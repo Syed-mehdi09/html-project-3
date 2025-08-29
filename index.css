@@ -1,0 +1,386 @@
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+#main {
+    width: 100%;
+    height: 100%;
+
+}
+
+#header {
+    width: 100%;
+    height: 14%;
+
+    position: fixed;
+    display: flex;
+    align-items: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    justify-content: space-around;
+    background-color: white;
+}
+
+#fake {
+    width: 100%;
+    height: 14%;
+    background-color: white;
+
+
+}
+
+#logo {
+    height: 70%;
+
+}
+
+#logo img {
+
+
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#page1 {
+    width: 100%;
+    height: 70%;
+    background-color: salmon;
+}
+
+
+
+.text {
+    display: flex;
+    color: rgb(44, 106, 221);
+
+
+
+
+}
+
+#contect {
+
+    font-weight: lighter;
+
+
+}
+
+#contect:hover {
+    color: lightcoral;
+}
+
+.icon {
+
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.icon:hover {
+    background-color: lightseagreen;
+}
+
+
+#login {
+
+    padding: 10px;
+    border-radius: 50px;
+    display: flex;
+
+}
+
+#login:hover {
+
+    background-color: lightskyblue;
+
+
+}
+
+#try {
+    background-color: rgb(62, 170, 62);
+    padding: 10px 20px;
+
+    color: white;
+}
+
+#try:hover {
+    background-color: rgb(7, 54, 38);
+}
+
+.text :hover {
+    color: rgb(240, 8, 43);
+
+
+}
+
+#page1 {
+    width: 100%;
+    height: 88vh;
+}
+
+#strip {
+    width: 100%;
+    height: 10%;
+    background: rgb(8, 8, 85);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+#strip u {
+    margin-left: 20px;
+
+}
+
+#head {
+    width: 100%;
+    height: 16%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(18, 18, 117);
+
+}
+
+#head H1 {
+    font-weight: 600;
+}
+
+#contain {
+    width: 100%;
+    height: 76%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#box1 {
+    width: 47%;
+    height: 90%;
+    background-color: white;
+
+
+}
+
+#box1 h1 {
+    color: rgb(16, 16, 77);
+    font-weight: 600;
+    font-size: 50px;
+    margin: 30px 10px;
+
+    width: 80%;
+}
+
+#box1 p {
+    margin: 30px 10px;
+
+    font-size: x-large;
+    font-weight: bold;
+
+}
+
+#btn {
+    display: flex;
+    align-items: center;
+}
+
+#btn1 {
+    margin: 20px 15px;
+    width: 23%;
+    padding: 10px 20px;
+    color: white;
+    background-color: lightblue;
+
+
+}
+
+#btn1:hover {
+    background-color: rgb(7, 65, 84);
+
+}
+
+#btn2 {
+    margin: 10px;
+    width: 23%;
+    padding: 10px 20px;
+    border: 1px solid lightskyblue;
+    color: rgb(130, 130, 217);
+
+
+
+}
+
+#btn2:hover {
+    background-color: lightskyblue;
+
+}
+
+
+
+
+
+
+
+
+
+
+#box2 {
+    width: 47%;
+    height: 90%;
+    margin-bottom: 73px;
+    margin-right: 13px;
+    
+
+
+    
+    
+
+    
+   
+    
+
+    
+
+}
+.card{
+    width: 100%;
+    height: 100%;
+    margin-bottom: 20px;
+
+    
+   
+}
+.card img{
+    width: 105%;
+    height: 105%;
+    
+}
+#page2{
+    width: 100%;
+    height: 70%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+#dog1{
+    width: 300px;
+    height: 400px;
+    background-color:whitesmoke;
+    margin: 30px;
+    border:2px solid whitesmoke;
+}
+ #dog1 img{
+        width: 100%;
+        height: 100%;
+ }
+ #dog1 h2{
+    margin: 20px;
+ }
+ #dog1 p{
+    margin: 30px;
+ }
+ 
+
+        
+        
+#dog2{
+    width: 300px;
+    height: 400px;
+    background-color:whitesmoke;
+     margin: 30px;
+     border:2px solid whitesmoke;
+     margin-top: px;
+
+    
+   
+
+    }
+     #dog2 img{
+        width: 100%;
+        height: 100%;
+ }
+ #dog2 h2{
+    margin: 20px;
+ }
+ #dog2 p{
+    margin: 34px;
+ }
+    #dog3{
+    width: 300px;
+    height: 400px;
+    background-color: whitesmoke;
+     margin: 30px;
+     border:2px solid whitesmoke;
+}
+     #dog3 img{
+        width: 100%;
+        height: 100%;
+ }
+ #dog3 h2{
+    margin: 20px;
+ }
+ #dog3 p{
+    margin: 30px;
+ }
+#dog4{
+    width: 300px;
+    height: 400px;
+    background-color:whitesmoke;
+     margin: 30px;
+     border:2px solid whitesmoke;
+}
+ #dog4 img{
+        width: 100%;
+        height: 100%;
+ }
+ #dog4 h2{
+    margin: 20px;
+ }
+ #dog4 p{
+    margin: 30px;
+ }
+ #heading{
+    width: 100%;
+    height: 20%;
+    background-color:white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1000px;
+    
+    
+    
+    
+ }
+ #heading1 {
+    
+    
+    width: 20%;
+    padding: 15px;
+    color:rgb(34, 98, 225);
+    background-color: whitesmoke;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+    font-size: x-large;
+    border : 2px solid rgb(19, 118, 240);
+
+
+}
+
+#heading1:hover {
+    background-color: rgb(143, 216, 240);
+    }
+

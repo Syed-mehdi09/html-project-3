@@ -1,0 +1,61 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+  
+}
+#main{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.shape{
+    margin-top: 10px;
+    margin-left: 10px;
+    width: 200px;
+    height: 200px;
+    
+    border: 1px solid black;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+#circle{
+    
+
+    border-radius: 50%;
+    
+}
+#circle:hover{
+    background-color: palegreen;
+}
+
+#damion {
+    margin-top: 35px;
+    rotate: 45deg;
+    width: 143px;
+    height: 143px;
+    translate: 30px;
+    
+    
+
+}
+#damion h1 {
+    rotate: -45deg;
+    
+    
+}
+#damion:hover{
+    background-color: brown;
+}
+#square:hover{
+    background-color: blue;
+}
+
